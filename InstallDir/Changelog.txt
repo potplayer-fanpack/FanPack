@@ -1,5 +1,15 @@
 ﻿Dziennik zmian w FanPack64
 
+Wersja 3.9.7167          [10.12.2026]
+=====================================
+= Zaktualizowano komponenty FFmpeg i FFprobe do wersji v9.1
+= Zaktualizowano yt-dlp do wersji v2026.12.06
+= Zaktualizowano MPC-BE Standalone Filters do wersji v1.9.3
+= Zaktualizowano MPC Video Renderer do wersji v0.11.1.2636
+= Zaktualizowano TorrServer.Matrix do wersji v152
+= Zaktualizowano yt-dlp do wersji v2026.10.26
+= Zaktualizowano 7za.exe do wersji v26.6
+
 Wersja 3.9.7151          [26.10.2026]
 =====================================
 = Zaktualizowano łącze do PotPlayer64.exe do wersji stabilnej 26.10.21

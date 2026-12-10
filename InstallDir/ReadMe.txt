@@ -53,7 +53,7 @@ Wszystko jest już skonfigurowane, instalujesz pakiet, uruchamiasz odtwarzacz i 
   na licencji Public Domain
   https://www.gyan.dev/ffmpeg/builds/#git-master-builds
 
-- Deno środowisko uruchomieniowe JavaScript do PotPlayer-Extension_yt-dlp
+- Deno - środowisko uruchomieniowe JavaScript do odtwarzania Youtube
   na licencji Public Domain
   https://github.com/denoland/deno
 
@@ -131,4 +131,4 @@ Przyjemności z oglądania filmów!
 Adam Malich
 
 
-Copyright (c) 2014-2025 potplayer-fanpack
+Copyright (c) 2014-2026 potplayer-fanpack

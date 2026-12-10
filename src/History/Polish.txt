@@ -2,6 +2,26 @@
 Historia wersji PotPlayer
 
 ----------------------------------------------------------
+[261203]
+----------------------------------------------------------
+* DXVA jest teraz domyślnie włączone
+* Dodano funkcję podwajania klatek GPU (obsługa FSR3, NVIDIA VFG, RIFE)
+
++ Dodano Franky Renderer
+  (https://github.com/mryx007/FrankyRenderer)
++ Dodaj obsługę 16 bitów do formatów bufora wyjściowego wideo
++ Dodano ustawienia siły interpolacji, wykrywania zmiany sceny oraz estymacji w połowie rozdzielczości do modułu podwajania liczby klatek działającego na CPU
++ Do funkcji podwajania liczby klatek dodano ustawienia docelowej liczby kl./s (dostosowywane do częstotliwości odświeżania monitora) oraz warunków jej stosowania
++ Dodano metodę mapowania tonów HDR opartą na metadanych dotyczących wartości szczytowych (BT.2390)
++ Dodano obsługę protokołu FTPS
+
+- Ulepszono funkcję D3D11 VSR, aby działała również z 10-bitowym sygnałem wyjściowym
+- Naprawiono problem, który powodował, że obraz wideo w formacie HLG był wyświetlany jako około 10% ciemniejszy
+- Naprawiono problem z nieprawidłowym działaniem przechodzenia klatka po klatce we wbudowanych modułach renderujących
+- Naprawiono problem z nieprawidłowym działaniem podczas korzystania z NVIDIA Smooth Motion
+- Ulepszono funkcję generowania napisów w czasie rzeczywistym
+
+----------------------------------------------------------
 [261021]
 ----------------------------------------------------------
 * Zmieniono domyślne moduły renderujące (D3D11 dla wideo, WASAPI dla audio)
