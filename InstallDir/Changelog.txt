@@ -1,14 +1,17 @@
 ﻿Dziennik zmian w FanPack64
 
-Wersja 3.9.7167          [10.12.2026]
+Wersja 3.9.7180          [14.12.2026]
 =====================================
++ Dodano Franky Renderer v1.2.6
 = Zaktualizowano komponenty FFmpeg i FFprobe do wersji v9.1
-= Zaktualizowano yt-dlp do wersji v2026.12.06
+= Zaktualizowano yt-dlp do wersji v2026.12.12
 = Zaktualizowano MPC-BE Standalone Filters do wersji v1.9.3
 = Zaktualizowano MPC Video Renderer do wersji v0.11.1.2636
 = Zaktualizowano TorrServer.Matrix do wersji v152
 = Zaktualizowano yt-dlp do wersji v2026.10.26
 = Zaktualizowano 7za.exe do wersji v26.6
+- Usunięto z dodatkowych ustawień Direct3D 11 Video Renderer (jest teraz jako domyślny w PotPlayer) 
+- Usunięto z dodatkowych ustawień Wasapi Audio Renderer (jest teraz jako domyślny w PotPlayer) 
 
 Wersja 3.9.7151          [26.10.2026]
 =====================================

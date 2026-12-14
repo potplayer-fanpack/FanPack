@@ -5,7 +5,7 @@
 
 #define MyAppName "FanPack64"
 #define MyBrandName "FanPack64"
-#define MyAppVersion "3.9.7167"
+#define MyAppVersion "3.9.7180"
 #define MyAppPublisher "PotPlayer Club"
 #define MyAppURL "https://github.com/potplayer-fanpack/FanPack"
 #define MyAppExeName "MyProg-x64.exe"
@@ -71,7 +71,7 @@ DialogFontBaseScaleWidth=6
 
 
 [Messages]
-BeveledLabel= 10.12.2026
+BeveledLabel= 14.12.2026
 
 
 [Tasks]
@@ -113,7 +113,7 @@ Name: "audsave";              Description: "{cm:tsk_audsave}";                  
 Name: "renaudio";             Description: "{cm:tsk_renaudio}";                   GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
 Name: "renaudio\auto";        Description: "{cm:tsk_renaudio_auto}";              GroupDescription: "{cm:tsk_group3}"; Flags: exclusive
 Name: "renaudio\directsound"; Description: "{cm:tsk_renaudio_directsound}";       GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
-Name: "renaudio\wasapi";      Description: "{cm:tsk_renaudio_wasapi}";            GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
+; Name: "renaudio\wasapi";      Description: "{cm:tsk_renaudio_wasapi}";            GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
 Name: "renaudio\sanear";      Description: "{cm:tsk_renaudio_sanear}";            GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
 Name: "crossfeed";            Description: "{cm:tsk_crossfeed}";                  GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
 Name: "virtual_dolby";        Description: "{cm:tsk_virtual_dolby}";              GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
@@ -121,8 +121,9 @@ Name: "virtual_dolby";        Description: "{cm:tsk_virtual_dolby}";            
 Name: "renderer";             Description: "{cm:tsk_renderer}";                   GroupDescription: "{cm:tsk_group4}";
 Name: "renderer\auto";        Description: "{cm:tsk_renderer_auto}";              GroupDescription: "{cm:tsk_group4}"; Flags: exclusive
 Name: "renderer\d3d9";        Description: "{cm:tsk_renderer_d3d9}";              GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked
-Name: "renderer\d3d11";       Description: "{cm:tsk_renderer_d3d11}";             GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked
+;Name: "renderer\d3d11";       Description: "{cm:tsk_renderer_d3d11}";             GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked
 Name: "renderer\madVR";       Description: "{cm:tsk_renderer_m}";                 GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked; Components: "madVR"
+Name: "renderer\franky";      Description: "{cm:tsk_renderer_f}";                 GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked; Components: "frankyren"
 Name: "extmpcvr";             Description: "{cm:tsk_extmpcvr}";                   GroupDescription: "{cm:tsk_group4}"; Flags: unchecked
 Name: "ffmpeg";               Description: "{cm:tsk_ffmpeg}";                     GroupDescription: "{cm:tsk_group4}"
 Name: "hwfirst";              Description: "{cm:tsk_hwfirst}";                    GroupDescription: "{cm:tsk_group4}"
@@ -149,17 +150,18 @@ Name: "custom";               Description: "{cm:comp_custom}"; Flags: iscustom
 
 [Components]
 #if localize == "true"
-Name: "program";              Description: "{cm:comp_program}"; Types: tweak full compact custom; Flags: fixed
-Name: "madVR";                Description: "{cm:comp_madVR}";   Types: tweak full custom
+Name: "program";              Description: "{cm:comp_program}";   Types: tweak full compact custom; Flags: fixed
+Name: "madVR";                Description: "{cm:comp_madVR}";     Types: tweak full custom
+Name: "frankyren";            Description: "{cm:comp_frankyren}"; Types: custom
 ; Check: not IsUpdate and not IsmadVRInstalled
-Name: "YTDLP";                Description: "{cm:comp_YTDLP}";   Types: tweak full custom
-Name: "FFmpeg";               Description: "{cm:comp_FFmpeg}";  Types: tweak full custom
-Name: "EXT";                  Description: "{cm:comp_ext}";     Types: tweak full custom
-Name: "Deno";                 Description: "{cm:comp_Deno}";    Types: tweak full custom
-Name: "ACE";                  Description: "{cm:comp_ACE}";     Types: custom
-Name: "TOR";                  Description: "{cm:comp_TOR}";     Types: custom
-Name: "Icaros";               Description: "{cm:comp_icaros}";  Types: custom; Check: not IsUpdate and not IsIcarosInstalled
-Name: "minfo";                Description: "{cm:comp_minfo}";   Types: custom
+Name: "YTDLP";                Description: "{cm:comp_YTDLP}";     Types: tweak full custom
+Name: "FFmpeg";               Description: "{cm:comp_FFmpeg}";    Types: tweak full custom
+Name: "EXT";                  Description: "{cm:comp_ext}";       Types: tweak full custom
+Name: "Deno";                 Description: "{cm:comp_Deno}";      Types: tweak full custom
+Name: "ACE";                  Description: "{cm:comp_ACE}";       Types: custom
+Name: "TOR";                  Description: "{cm:comp_TOR}";       Types: custom
+Name: "Icaros";               Description: "{cm:comp_icaros}";    Types: custom; Check: not IsUpdate and not IsIcarosInstalled
+Name: "minfo";                Description: "{cm:comp_minfo}";     Types: custom
 #endif
 
 
@@ -196,6 +198,7 @@ Source: "InstallDir\PxShader\*";                      DestDir: "{app}\PxShader";
 Source: "InstallDir\PotPlayerMini64.dpl";             DestDir: "{app}";                                      Components: "program"; Flags: ignoreversion
 Source: "InstallDir\reg\pot64_settings.reg";          DestDir: "{tmp}";                                      Components: "program"; Flags: ignoreversion deleteafterinstall
 Source: "InstallDir\reg\delete_pot_progs_hkcu.reg";   DestDir: "{app}\reg";                                  Components: "program"; Flags: ignoreversion
+Source: "InstallDir\reg\delete_franky.reg";           DestDir: "{app}\reg";                                  Components: "program"; Flags: ignoreversion
 Source: "src\History\Polish.txt";                     DestDir: "{autopf}\DAUM\PotPlayer\History";            Components: "program"; Flags: ignoreversion uninsneveruninstall; Languages: "pl"
 Source: "src\Language\Polish.ini";                    DestDir: "{autopf}\DAUM\PotPlayer\Language";           Components: "program"; Flags: ignoreversion uninsneveruninstall; Languages: "pl"
 ; OpenCodec
@@ -253,9 +256,7 @@ Source: "src\Logos\PotPlayer2.png";                   DestDir: "{autopf}\DAUM\Po
 Source: "7za.exe";                                    DestDir: "{tmp}";                                      Flags: deleteafterinstall
 ;
 Source: "{fonts}\Oswald-Regular.ttf";                 DestDir: "{autofonts}"; FontInstall: "Oswald Regular"; Flags: onlyifdoesntexist uninsneveruninstall
-;
-;Source: "InstallDir\Updater.exe";                     DestDir: "{app}";                                      Components: "program"; Flags: ignoreversion
-;Source: "InstallDir\Updater.ini";                     DestDir: "{app}";                                      Components: "program"; Flags: ignoreversion   
+
 
 #include "include/files-acestream.iss"
 #include "include/files-components.iss"
@@ -290,13 +291,17 @@ Type: files; Name: "{autopf}\DAUM\PotPlayer\FileList.txt"
 [Run]
 #if localize == "true"
 ;----------------- Rozpakowywanie archiwów 7z -----------------
-Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\Module64.7z"" -o""{autopf}\DAUM\PotPlayer\Module"" * -r -aoa"; Flags: runhidden; StatusMsg: "{cm:msg_extracting}"; Components: "program"
-Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\madVR.7z"" -o""{autopf}\madVR"" * -r -aoa";                    Flags: runhidden; StatusMsg: "{cm:msg_extmadVR}";   Components: "madVR"
-Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\lib.7z"" -o""{userappdata}\AceStream\engine\lib"" * -r -aoa";  Flags: runhidden; StatusMsg: "{cm:msg_extAceLib}";  Components: "ACE"
+Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\Module64.7z"" -o""{autopf}\DAUM\PotPlayer\Module"" * -r -aoa";  Flags: runhidden; StatusMsg: "{cm:msg_extracting}"; Components: "program"
+Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\madVR.7z"" -o""{autopf}\madVR"" * -r -aoa";                     Flags: runhidden; StatusMsg: "{cm:msg_extmadVR}";   Components: "madVR"
+Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\Franky Renderer.7z"" -o""{autopf}\Franky Renderer"" * -r -aoa"; Flags: runhidden; StatusMsg: "{cm:msg_extfranky}";  Components: "frankyren"
+Filename: "{tmp}\7za.exe"; Parameters: "x ""{tmp}\lib.7z"" -o""{userappdata}\AceStream\engine\lib"" * -r -aoa";   Flags: runhidden; StatusMsg: "{cm:msg_extAceLib}";  Components: "ACE"
 
 ;----------------- Przenoszenie plików pakietu FFmpeg -----------------
 Filename: "{cmd}"; Parameters: "/C move ""{tmp}\ffmpeg-9.1-essentials_build\bin\ffmpeg.exe"" ""{autopf}\DAUM\PotPlayer\Module\ffmpeg.exe""";   Components: "FFmpeg"; Flags: runhidden
 Filename: "{cmd}"; Parameters: "/C move ""{tmp}\ffmpeg-9.1-essentials_build\bin\ffprobe.exe"" ""{autopf}\DAUM\PotPlayer\Module\ffprobe.exe"""; Components: "FFmpeg"; Flags: runhidden
+
+;----------------- Instalacja Franky Renderer -----------------
+Filename: "{autopf}\Franky Renderer\Install.cmd"; Parameters: "/s"; WorkingDir: "{autopf}\Franky Renderer"; Flags: runhidden waituntilterminated; Check: FileExists(ExpandConstant('{autopf}\Franky Renderer\Install.cmd')); Components: "frankyren"
 
 ;----------------- Instalacja Icaros -----------------
 Filename: "{tmp}\Icaros.exe"; Parameters: "/VERYSILENT"; WorkingDir: "{tmp}"; Description: "{cm:msg_install_icaros}"; StatusMsg: "{cm:msg_install_icaros}"; Check: FileExists(ExpandConstant('{tmp}\Icaros.exe')); Components: "Icaros"
@@ -318,11 +323,16 @@ Filename: "https://chrome.google.com/webstore/search/potplayer"; Description: "{
 ;----------------- Ubijanie procesu PotPlayer -----------------
 Filename: "{autopf}\DAUM\PotPlayer\KillPot64.exe"; WorkingDir: "{autopf}\DAUM\PotPlayer"; RunOnceId: "DelService"; Flags: shellexec runhidden
 
+;----------------- Usuwanie Franky Renderer (cmd) -----------------
+Filename: "{autopf}\Franky Renderer\Uninstall.cmd"; Parameters: "/s"; WorkingDir: "{autopf}\Franky Renderer"; RunOnceId: "DelFrankyRen"; Flags: shellexec runhidden; Check: FileExists(ExpandConstant('{autopf}\Franky Renderer\Uninstall.cmdt')); Components: "frankyren"
+
 ;----------------- Usuwanie madVR (bat) -----------------
 Filename: "{app}\delete madVR.bat"; WorkingDir: "{app}"; RunOnceId: "DelmadVR"; Flags: shellexec runhidden; Check: FileExists(ExpandConstant('{app}\delete madVR.bat')); Components: "madVR"
 
 ;----------------- Usuwanie wpisów rejestru -----------------
 Filename: "reg"; Parameters: "IMPORT delete_pot_progs_hkcu.reg /reg:64"; WorkingDir: "{app}\reg"; RunOnceId: "DelReg"; Flags: waituntilterminated runhidden shellexec
+;
+Filename: "reg"; Parameters: "IMPORT delete_franky.reg /reg:64";    WorkingDir: "{app}\reg"; RunOnceId: "DelRegFranky"; Flags: waituntilterminated runhidden shellexec
 
 ;----------------- Przenoszenie oryginalnych plików PotPlayer -----------------
 Filename: "{cmd}"; Parameters: "/C IF EXIST ""{app}\AviSynth\*.*"" (MOVE /Y ""{app}\AviSynth\*.*"" ""{autopf}\DAUM\PotPlayer\AviSynth"")"; RunOnceId: "MoveAVS"; Flags: runhidden
@@ -335,6 +345,7 @@ Type: filesandordirs; Name: "{tmp}\ffmpeg-9.1-essentials_build"
 Type: filesandordirs; Name: "{app}"
 Type: filesandordirs; Name: "{autopf}\DAUM\PotPlayer\Module\MI"
 Type: filesandordirs; Name: "{autopf}\madVR"; Components: "madvr"
+Type: filesandordirs; Name: "{autopf}\Franky Renderer"; Components: "frankyren"
 Type: filesandordirs; Name: "{autopf}\DAUM\PotPlayer\Module\LAV"
 Type: filesandordirs; Name: "{autopf}\DAUM\PotPlayer\Module\MPC-BE"
 Type: filesandordirs; Name: "{autopf}\DAUM\PotPlayer\Module\XySubFilter"
@@ -344,7 +355,10 @@ Type: filesandordirs; Name: "{userappdata}\PotPlayerMini64\Extension"
 Type: filesandordirs; Name: "{userappdata}\PotPlayerMini64\TorrServer"
 Type: filesandordirs; Name: "{userappdata}\.ACEStream" 
 Type: filesandordirs; Name: "{userappdata}\AceStream"
-Type: filesandordirs; Name: "{localappdata}\deno" 
+Type: filesandordirs; Name: "{userappdata}\FrankyRenderer"
+Type: filesandordirs; Name: "{localappdata}\deno"
+Type: filesandordirs; Name: "{localappdata}\FrankyRenderer"
+Type: filesandordirs; Name: "{localappdata}\PlaceboRenderer"
 Type: filesandordirs; Name: "C:\_acestream_cache_" 
 Type: filesandordirs; Name: "D:\_acestream_cache_"
 Type: files;          Name: "{autopf}\DAUM\PotPlayer\Module\LAV\LAVVideo.ax"
@@ -818,7 +832,7 @@ var
   I: Integer;
 begin
   Log('Deleting temp files...');
-  SetArrayLength(TempFiles, 9);
+  SetArrayLength(TempFiles, 10);
   TempFiles[0] := ExpandConstant('{tmp}\Module64.7z');
   TempFiles[1] := ExpandConstant('{tmp}\Icaros.exe');
   TempFiles[2] := ExpandConstant('{tmp}\madVR.7z');
@@ -828,6 +842,7 @@ begin
   TempFiles[6] := ExpandConstant('{tmp}\deno-x86_64-pc-windows-msvc.zip');
   TempFiles[7] := ExpandConstant('{tmp}\ffmpeg-9.1-essentials_build.7z');
   TempFiles[8] := ExpandConstant('{tmp}\lib.7z');
+  TempFiles[9] := ExpandConstant('{tmp}\Franky Renderer.7z');
 
   for I := 0 to GetArrayLength(TempFiles) - 1 do
   begin
@@ -857,6 +872,7 @@ begin
     RegisterFilter('{autopf}\DAUM\PotPlayer\Module\MPC-BE\MPCVideoDec.ax');
     RegisterFilter('{autopf}\DAUM\PotPlayer\Module\XySubFilter\XySubFilter.dll');
     RegisterFilter('{autopf}\madVR\madVR64.ax');
+    RegisterFilter('{autopf}\Franky Renderer\FrankyRenderer.ax');
 
     // Odświeżenie pulpitu
     SHChangeNotify($8000000, $1000, 0, 0);
@@ -884,6 +900,7 @@ begin
     UnregisterFilter('{autopf}\DAUM\PotPlayer\Module\MPC-BE\MpcAudioRenderer.ax');
     UnregisterFilter('{autopf}\DAUM\PotPlayer\Module\MPC-BE\MPCVideoDec.ax');
     UnregisterFilter('{autopf}\madVR\madVR64.ax');
+    UnregisterFilter('{autopf}\Franky Renderer\FrankyRenderer.ax');
   end;
 end;
 

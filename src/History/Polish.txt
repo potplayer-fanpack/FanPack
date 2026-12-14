@@ -2,7 +2,7 @@
 Historia wersji PotPlayer
 
 ----------------------------------------------------------
-[261203]
+[261211]
 ----------------------------------------------------------
 * DXVA jest teraz domyślnie włączone
 * Dodano funkcję podwajania klatek GPU (obsługa FSR3, NVIDIA VFG, RIFE)
@@ -14,6 +14,7 @@ Historia wersji PotPlayer
 + Do funkcji podwajania liczby klatek dodano ustawienia docelowej liczby kl./s (dostosowywane do częstotliwości odświeżania monitora) oraz warunków jej stosowania
 + Dodano metodę mapowania tonów HDR opartą na metadanych dotyczących wartości szczytowych (BT.2390)
 + Dodano obsługę protokołu FTPS
++ Dodano model Cohere Transcribe 2.0 do generowania napisów
 
 - Ulepszono funkcję D3D11 VSR, aby działała również z 10-bitowym sygnałem wyjściowym
 - Naprawiono problem, który powodował, że obraz wideo w formacie HLG był wyświetlany jako około 10% ciemniejszy
