@@ -20,6 +20,7 @@ Wszystko jest już skonfigurowane, instalujesz pakiet, uruchamiasz odtwarzacz i 
 - [_MPC Video Renderer_](https://github.com/Aleksoid1978/VideoRenderer) zgodnie z licencją "GNU LGPL" - Copyright (c) 2018-2026 Alex Marsev
 - [_Sanear Audio Renderer_](https://github.com/alexmarsev/sanear) zgodnie z licencją "GNU LGPL" - Copyright (c) 2015 Alex Marsev
 - [_madVR_](http://forum.doom9.org/showthread.php?t=146228) [specjalnie przygotowany plik instalacyjny] zgodnie z licencją "license.txt" - Copyright (c) 2009-2023 Mathias Rauen
+- [ Franky Renderer ](https://github.com/mryx007/FrankyRenderer) zgodnie z licencją "GNU GPL"
 - [_LAV Filters_](https://github.com/Nevcairiel/LAVFilters) zgodnie z licencją GPL-2.0 - Copyright (c) 2010-2026, Nevcairiel
 - [_Icaros_](http://shark007.net/tools.html) zgodnie z licencją "Icaros License.txt" - Copyright (c) 2010-2023, Tabibito Technology
 - [_yt-dlp_](https://github.com/yt-dlp/yt-dlp) i skrypt do pobierania wideo na licencji Public Domain, Copyright (c) 2012-2026, yt-dlp
