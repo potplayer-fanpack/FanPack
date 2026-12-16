@@ -113,7 +113,6 @@ Name: "audsave";              Description: "{cm:tsk_audsave}";                  
 Name: "renaudio";             Description: "{cm:tsk_renaudio}";                   GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
 Name: "renaudio\auto";        Description: "{cm:tsk_renaudio_auto}";              GroupDescription: "{cm:tsk_group3}"; Flags: exclusive
 Name: "renaudio\directsound"; Description: "{cm:tsk_renaudio_directsound}";       GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
-; Name: "renaudio\wasapi";      Description: "{cm:tsk_renaudio_wasapi}";            GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
 Name: "renaudio\sanear";      Description: "{cm:tsk_renaudio_sanear}";            GroupDescription: "{cm:tsk_group3}"; Flags: exclusive unchecked
 Name: "crossfeed";            Description: "{cm:tsk_crossfeed}";                  GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
 Name: "virtual_dolby";        Description: "{cm:tsk_virtual_dolby}";              GroupDescription: "{cm:tsk_group3}"; Flags: unchecked
@@ -121,7 +120,6 @@ Name: "virtual_dolby";        Description: "{cm:tsk_virtual_dolby}";            
 Name: "renderer";             Description: "{cm:tsk_renderer}";                   GroupDescription: "{cm:tsk_group4}";
 Name: "renderer\auto";        Description: "{cm:tsk_renderer_auto}";              GroupDescription: "{cm:tsk_group4}"; Flags: exclusive
 Name: "renderer\d3d9";        Description: "{cm:tsk_renderer_d3d9}";              GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked
-;Name: "renderer\d3d11";       Description: "{cm:tsk_renderer_d3d11}";             GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked
 Name: "renderer\madVR";       Description: "{cm:tsk_renderer_m}";                 GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked; Components: "madVR"
 Name: "renderer\franky";      Description: "{cm:tsk_renderer_f}";                 GroupDescription: "{cm:tsk_group4}"; Flags: exclusive unchecked; Components: "frankyren"
 Name: "extmpcvr";             Description: "{cm:tsk_extmpcvr}";                   GroupDescription: "{cm:tsk_group4}"; Flags: unchecked

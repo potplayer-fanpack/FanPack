@@ -37,6 +37,10 @@ Wszystko jest już skonfigurowane, instalujesz pakiet, uruchamiasz odtwarzacz i 
   Copyright (c) 2009-2019, Mathias Rauen
   http://forum.doom9.org/showthread.php?t=146228
 
+- Franky Renderer zgodnie z licencją "GPL 3.0 License"
+  Copyright (c) 2026, mryx007
+  https://github.com/mryx007/FrankyRenderer
+
 - LAV Filters - zgodnie z licencją GPL-2.0
   Copyright (c) 2010-2025, Nevcairiel
   https://github.com/Nevcairiel/LAVFilters
