@@ -71,7 +71,7 @@ DialogFontBaseScaleWidth=6
 
 
 [Messages]
-BeveledLabel= 14.12.2026
+BeveledLabel= 18.12.2026
 
 
 [Tasks]
